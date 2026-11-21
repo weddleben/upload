@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>404 — Page not found</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+        }
+        img {
+            display: block;
+            max-width: 85%;
+            height: auto;
+        }
+        @media (max-width: 600px) {
+            body {
+                box-sizing: border-box;
+                align-items: start;
+                padding-top: 15svh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="{{ url_for('static', filename='images/404.gif') }}" alt="404 — Page not found">
+</body>
+</html>

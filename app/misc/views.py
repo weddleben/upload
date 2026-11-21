@@ -9,7 +9,7 @@ def bad_request(e):
 
 @app.errorhandler(404)
 def not_found(e):
-    return "not found", 404
+    return render_template("404.html"), 404
 
 @app.errorhandler(405)
 def not_allowed(e):
